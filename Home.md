@@ -4,7 +4,7 @@ Demostration page : https://cnconline.info/LiquidX
 
 ***
 
-![Database data managment (CRUD)](https://github.com/cristianandreon/Liquid/blob/master/src/META-INF/resources/liquid/images/selectionToBeanGUI.png)
+![Database data managment (CRUD)](https://github.com/cristianandreon/LiquidX/blob/master/web/images/selectionToBeanGUI.png)
 
-![Automatic beans](https://github.com/cristianandreon/Liquid/blob/master/src/META-INF/resources/liquid/images/selectionToBean.png)
+![Automatic beans](https://github.com/cristianandreon/LiquidX/blob/master/web/images/selectionToBean.png)
 
