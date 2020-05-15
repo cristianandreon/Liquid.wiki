@@ -3,6 +3,6 @@
 Demostration page : https://cnconline.info/LiquidX
 
 ***
-![Database data managment](https://github.com/cristianandreon/Liquid/src/META-INF/resources/liquid/images/selectionToBeanGUI.png)
+![Database data managment](https://github.com/cristianandreon/Liquid/tree/master/src/META-INF/resources/liquid/images/selectionToBeanGUI.png)
 
-![Automatic beans](https://github.com/cristianandreon/Liquid/src/META-INF/resources/liquid/images/selectionToBean.png)
+![Automatic beans](https://github.com/cristianandreon/Liquid/tree/master/src/META-INF/resources/liquid/images/selectionToBean.png)
