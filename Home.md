@@ -12,7 +12,7 @@ Database data managment and Foreign tables navigation :
 
 ***
 
-![Database data managment (CRUD)](https://github.com/cristianandreon/LiquidX/blob/master/web/images/selectionToBeanGUI.png)
+![Database data managment (CRUD)](https://github.com/cristianandreon/Liquid/blob/master/src/META-INF/resources/liquid/images/selectionToBeanGUI.png)
 # 
 # 
 # 
@@ -22,7 +22,7 @@ Automatic bean cretion, ready for data manipulation
 
 ***
 
-![Automatic beans](https://github.com/cristianandreon/LiquidX/blob/master/web/images/selectionToBean.png)
+![Automatic beans](https://github.com/cristianandreon/Liquid/blob/master/src/META-INF/resources/liquid/images/selectionToBean.png)
 # 
 # 
 # 
