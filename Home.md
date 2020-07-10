@@ -18,7 +18,7 @@ Database data managment and Foreign tables navigation :
 # 
 # 
 # 
-Automatic bean cretion, ready for data manipulation
+Automatic bean's creation, ready for data manipulations
 
 ***
 
