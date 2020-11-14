@@ -1,6 +1,7 @@
 # **Liquid**, Java Framework
 
-Demostration page : https://cnconline.info/LiquidX
+Framework's web site : http://liquid-framework.org
+
 
 Some snapshopt :
 # 
