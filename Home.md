@@ -29,4 +29,4 @@ Automatic bean's creation, ready for data manipulations
 # 
 # 
 # 
-For more, visit https://cnconline.info/LiquidX or contact me :
+For more, visit http://liquid-framework.org or contact me :
